@@ -1,0 +1,14 @@
+{
+  "name": "risposte-64bit",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "prova": "node prova.mjs" },
+  "devDependencies": { "wrangler": "^4" },
+  "cloudflare": {
+    "bindings": {
+      "IG_TOKEN": { "description": "Il token di Instagram: developers.facebook.com, la tua app, Instagram, Generate token accanto a 64bit.ecu." },
+      "CLAUDE_KEY": { "description": "La chiave API di Claude: platform.claude.com, API keys." },
+      "PAROLA": { "description": "Una parola a tua scelta per aprire la pagina delle risposte dal telefono." }
+    }
+  }
+}

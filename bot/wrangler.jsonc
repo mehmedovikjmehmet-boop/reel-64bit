@@ -1,0 +1,10 @@
+{
+  // 64bit.ecu: risposte automatiche ai commenti di Instagram
+  "name": "risposte-64bit",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "triggers": { "crons": ["*/5 * * * *"] },
+  "kv_namespaces": [{ "binding": "STATO", "id": "00000000000000000000000000000000" }],
+  "vars": { "MODELLO": "claude-sonnet-5-6", "FATTI": "https://raw.githubusercontent.com/mehmedovikjmehmet-boop/reel-64bit/risposte/fatti.json" },
+  "observability": { "enabled": true }
+}
